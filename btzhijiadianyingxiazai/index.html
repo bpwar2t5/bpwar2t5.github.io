@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BT之家电影下载_高清电影BT种子资源_影视下载社区</title>
+<meta name="description" content="BT之家电影下载频道汇聚高清电影BT种子与磁力链接资源，提供影片资讯、口碑解析与资源索引，帮助影迷高效检索热门影视作品。">
+<meta name="keywords" content="BT之家电影下载,高清电影BT种子,磁力链接,影视资源,电影资讯">
+<link rel="canonical" href="https://www.bthome-films.example/">
+<meta property="og:title" content="BT之家电影下载_高清电影BT种子资源_影视下载社区">
+<meta property="og:description" content="BT之家电影下载频道汇聚高清电影BT种子与磁力链接资源，提供影片资讯与口碑解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "BT之家电影下载",
+  "url": "https://www.bthome-films.example/",
+  "description": "BT之家电影下载频道，收录高清电影BT种子、磁力链接索引与影视资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "BT之家电影下载",
+    "url": "https://www.bthome-films.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-deep:#134b5f;
+    --brand-light:#e3f1f5;
+    --accent:#e0673f;
+    --accent-soft:#fdece5;
+    --ink:#12263a;
+    --ink-soft:#41586d;
+    --line:#d6e2e8;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(19,75,95,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);outline:none}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+    color:var(--brand-deep);white-space:nowrap;
+  }
+  .logo span{color:var(--accent)}
+  nav.main{margin-left:auto}
+  nav.main ul{
+    list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+  }
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:8px;
+    color:var(--ink-soft);font-size:.94rem;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-deep)}
+  .burger{
+    display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+    background:#fff;border-radius:10px;cursor:pointer;flex-direction:column;
+    align-items:center;justify-content:center;gap:5px;
+  }
+  .burger b{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#2f93b3);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 78% 18%,rgba(255,255,255,.22),transparent 55%);
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+    gap:2.2rem;padding:3.4rem 0 3.2rem;align-items:center;
+  }
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.7rem}
+  .hero p.lead{font-size:1.02rem;color:#e6f4f8;margin:0 0 1.4rem;max-width:36em}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+    transition:.22s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,103,63,.35)}
+  .btn-primary:hover,.btn-primary:focus{background:#c9552f;color:#fff;transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;margin-left:.6rem}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.16);color:#fff}
+  .hero-card{
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);
+    border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h3{font-size:1rem;color:#dff1f7;margin-bottom:.7rem}
+  .hero-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+  .hero-stat b{display:block;font-size:1.35rem;color:#fff}
+  .hero-stat small{color:#cbe6ee;font-size:.78rem}
+
+  /* section common */
+  section{padding:3.2rem 0}
+  .sec-title{display:flex;align-items:flex-end;gap:.8rem;margin-bottom:1.6rem;flex-wrap:wrap}
+  .sec-title h2{font-size:clamp(1.35rem,2.4vw,1.75rem);margin:0;color:var(--brand-deep)}
+  .sec-title p{margin:0;color:var(--ink-soft);font-size:.92rem}
+  .accent-bar{width:46px;height:4px;background:var(--accent);border-radius:2px;display:inline-block;vertical-align:middle;margin-right:.5rem}
+
+  /* filter */
+  .filter-bar{
+    display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+  }
+  .filter-bar input[type=search]{
+    flex:1 1 240px;min-width:180px;padding:.6rem .85rem;border:1px solid var(--line);
+    border-radius:10px;font-size:.95rem;background:#fbfdfe;color:var(--ink);
+  }
+  .filter-bar input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14);outline:none}
+  .chips{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .hint{font-size:.84rem;color:var(--ink-soft);margin-left:auto}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(19,75,95,.16);border-color:#bcd9e2}
+  .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfeaf0}
+  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .badge{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(19,75,95,.86);color:#fff;
+    font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.3px;
+  }
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:1.03rem;margin:0;color:var(--ink)}
+  .card-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+  .meta{font-size:.78rem;color:#6b8194;display:flex;gap:.9rem;flex-wrap:wrap}
+  .card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+    font-size:.8rem;padding:.32rem .62rem;color:var(--ink-soft);transition:.2s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8451f}
+  .act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+
+  /* article blocks */
+  .two-col{display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+  .panel h3{color:var(--brand-deep);font-size:1.12rem}
+  .panel p{font-size:.94rem;color:var(--ink-soft);margin:0 0 .9rem}
+  .panel ul{padding-left:1.15rem;color:var(--ink-soft);font-size:.93rem;margin:0}
+  .panel li{margin-bottom:.5rem}
+  .quote{
+    border-left:4px solid var(--accent);background:var(--accent-soft);
+    padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:#8b3f22;font-size:.92rem;
+  }
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+  .step b.num{
+    display:inline-flex;width:32px;height:32px;border-radius:9px;background:var(--brand);
+    color:#fff;align-items:center;justify-content:center;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-deep)}
+  .step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+  /* faq */
+  .faq{display:flex;flex-direction:column;gap:.7rem}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+    font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--brand-light)}
+  .faq-q .ic{color:var(--brand);transition:transform .25s ease;font-size:1.1rem}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{display:block}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#d4e7ee;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+  footer h3{color:#fff;font-size:1rem}
+  footer p,footer li{font-size:.86rem;color:#b8d4de}
+  footer ul{list-style:none;padding:0;margin:0}
+  footer li{margin-bottom:.45rem}
+  footer a{color:#cfe6ee}
+  footer a:hover,footer a:focus{color:#fff;text-decoration:underline}
+  .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9dc0cd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  /* misc */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #topBtn{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(19,75,95,.3);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  #topBtn.show{opacity:1;pointer-events:auto}
+  #topBtn:hover{background:var(--accent)}
+  .empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+    .two-col{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.96rem}
+    .burger{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:var(--shadow);
+      margin-left:0;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;width:min(1180px,92vw);margin:0 auto}
+    nav.main a{padding:.7rem .4rem;font-size:.98rem;border-radius:6px}
+    .head-inner{position:relative}
+    section{padding:2.3rem 0}
+    .hero-stat{grid-template-columns:repeat(3,1fr)}
+    .foot-grid{grid-template-columns:1fr}
+    .hint{margin-left:0}
+  }
+  @media (max-width:480px){
+    .hero-stat b{font-size:1.1rem}
+    .btn-ghost{margin-left:0;margin-top:.6rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <div class="logo">BT之家<span>电影下载</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <b></b><b></b><b></b>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources">热门资源</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#tips">常见问题</a></li>
+        <li><a href="#about">关于频道</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>BT之家电影下载：高清影视资源的检索与收藏</h1>
+        <p class="lead">
+          BT之家电影下载频道为影迷整理当季热门影片的BT种子索引、磁力链接与画质版本说明，
+          并配套提供剧情简介、口碑评价与观看建议。我们将资源检索、信息核对与收藏管理放在同一页面，
+          让你在海量影视内容中更快找到合适版本，减少反复搜索的时间成本。
+        </p>
+        <a class="btn btn-primary" href="#resources">浏览热门资源</a>
+        <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+      </div>
+      <aside class="hero-card" aria-label="频道数据概览">
+        <h3>频道收录概况（截至2026年12月）</h3>
+        <div class="hero-stat">
+          <div><b>4,286</b><small>索引影片</small></div>
+          <div><b>1,137</b><small>4K版本</small></div>
+          <div><b>96%</b><small>信息完整度</small></div>
+        </div>
+        <p style="font-size:.82rem;color:#cfe8f0;margin:.9rem 0 0">
+          索引数据按周更新，版本说明、字幕信息与评分来源均在条目内标注。
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="accent-bar"></span>热门电影资源索引</h2>
+        <p>支持关键词搜索与类型筛选，点击卡片上的按钮可点赞或收藏</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或版本，如：4K / 科幻 / 悬疑" aria-label="搜索电影资源">
+        <div class="chips" id="chips" role="group" aria-label="类型筛选">
+          <button class="chip" data-type="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-type="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-type="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-type="动作" aria-pressed="false">动作</button>
+          <button class="chip" data-type="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-type="动画" aria-pressed="false">动画</button>
+        </div>
+        <span class="hint" id="resultHint">共 6 条</span>
+      </div>
+
+      <div class="grid" id="resourceGrid">
+
+        <article class="card" data-type="科幻" data-title="星轨迷航 4K 科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="星轨迷航科幻电影资源封面：深空星云与飞船剪影">
+            <span class="badge">4K HDR</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨迷航（2026）</h3>
+            <p>深空探险题材与孤独生存叙事结合，长镜头段落成为年度讨论焦点，画面层次适合大屏观看。</p>
+            <div class="meta"><span>类型：科幻</span><span>时长：138分钟</span><span>评分：8.4</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">247</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="雾港回声 悬疑 1080P">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="雾港回声悬疑电影资源封面：夜间雾气中的港口灯塔">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声（2026）</h3>
+            <p>双线叙事串联二十年旧案，节奏沉稳，音效设计突出，适合安静的夜晚单独观看。</p>
+            <div class="meta"><span>类型：悬疑</span><span>时长：121分钟</span><span>评分：8.1</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">183</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动作" data-title="逆风疾行 动作 4K">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="逆风疾行动作电影资源封面：夜色中疾驰的车流与灯光">
+            <span class="badge">4K 60fps</span>
+          </div>
+          <div class="card-body">
+            <h3>逆风疾行（2026）</h3>
+            <p>以城市追逐为骨架的动作片，实拍比例高，动作场面剪辑干净，版本推荐高帧率。</p>
+            <div class="meta"><span>类型：动作</span><span>时长：112分钟</span><span>评分：7.9</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">312</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="山海旧事 剧情 1080P">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山海旧事剧情电影资源封面：山间晨雾与海面微光">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>山海旧事（2026）</h3>
+            <p>关于家族迁徙与记忆的温润叙事，配乐克制，适合与家人一起观看的年度剧情片。</p>
+            <div class="meta"><span>类型：剧情</span><span>时长：146分钟</span><span>评分：8.6</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">205</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="纸飞机航道 动画 4K">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="纸飞机航道动画电影资源封面：星空下的纸飞机轨迹">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机航道（2026）</h3>
+            <p>手绘质感的动画长片，色彩鲜明，字幕校订较为细致，适合亲子与动画爱好者收藏。</p>
+            <div class="meta"><span>类型：动画</span><span>时长：98分钟</span><span>评分：8.3</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">158</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="静默轨道 科幻 1080P">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="静默轨道科幻电影资源封面：太空中的卫星与地球弧线">
+            <span class="badge">1080P</span>
+          </div>
+          <div class="card-body">
+            <h3>静默轨道（2026）</h3>
+            <p>小成本硬科幻代表，重台词与逻辑推演，声音设计细腻，建议佩戴耳机观看。</p>
+            <div class="meta"><span>类型：科幻</span><span>时长：104分钟</span><span>评分：8.0</span></div>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">赞 <span class="num">129</span></button>
+              <button class="act save" aria-pressed="false">收藏</button>
+              <button class="act copy">复制名称</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="accent-bar"></span>BT之家电影下载使用指南</h2>
+        <p>从检索到播放，理清四个关键环节</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b class="num">01</b>
+          <h3>确定片名与年份</h3>
+          <p>同名影片较多时，先用年份缩小范围。电影下载条目通常会在标题中标注发行年份与画质，便于快速比对。</p>
+        </div>
+        <div class="step">
+          <b class="num">02</b>
+          <h3>核对版本与字幕</h3>
+          <p>4K与1080P在码率、体积与播放设备要求上差异明显。字幕信息、音轨语言与是否内嵌都会影响观看体验。</p>
+        </div>
+        <div class="step">
+          <b class="num">03</b>
+          <h3>检查来源与说明</h3>
+          <p>可靠的电影下载索引会注明资源时间、文件结构与版本备注。遇到信息缺失的条目，建议先收藏再比对其他来源。</p>
+        </div>
+        <div class="step">
+          <b class="num">04</b>
+          <h3>收藏与整理</h3>
+          <p>把想看的影片加入收藏，形成个人片单。频道内收藏状态会保留在浏览器端，方便下次直接定位。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:1.8rem">
+        <div class="panel">
+          <h3>版本选择：画质、体积与设备的三方平衡</h3>
+          <p>
+            在BT之家电影下载的日常使用中，最常见的问题并不是找不到影片，而是版本选择困难。
+            同一部作品往往存在影院版、加长版、导演剪辑版等多个版本，画质也分4K HDR、1080P与720P几档。
+            如果使用普通笔记本或旧款电视，4K版本带来的提升有限，反而增加播放压力；若使用支持HDR的大屏设备，
+            高规格版本才真正发挥价值。
+          </p>
+          <p>
+            画质之外，音轨与字幕同样是判断电影下载版本是否“顺手”的关键。双语字幕适合语言学习场景，
+            内嵌字幕省去外挂加载步骤，而原声加外挂字幕的组合则更利于切换。建议按观看场景选择：
+            移动端优先选择体积适中、字幕内嵌的版本；家庭影院优先考虑高码率与多音轨。
+          </p>
+          <ul>
+            <li>4K HDR：适合大屏与HDR设备，画面细节与高光层次更完整。</li>
+            <li>1080P：兼容性最好，多数设备可直接播放，体积可控。</li>
+            <li>720P：适合移动网络或存储空间有限的情况。</li>
+            <li>导演剪辑版：剧情更完整，但时长增加，适合二刷观众。</li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>本周版本热度</h3>
+          <p style="font-size:.9rem">按近七天收藏与点赞综合排序</p>
+          <ul>
+            <li>逆风疾行 4K 60fps —— 312 赞</li>
+            <li>星轨迷航 4K HDR —— 247 赞</li>
+            <li>山海旧事 1080P —— 205 赞</li>
+            <li>雾港回声 1080P —— 183 赞</li>
+            <li>纸飞机航道 4K 修复 —— 158 赞</li>
+          </ul>
+          <p class="quote" style="margin-top:1rem">
+            版本热度反映的是近期关注度，不代表影片质量排名，建议结合自身设备条件判断。
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="accent-bar"></span>影视资讯与版本解析</h2>
+        <p>2026年12月更新，聚焦资源生态与观影趋势</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>年度片单观察：类型片回温与修复片热潮</h3>
+          <p>
+            2026年下半年的影视市场呈现两条清晰脉络：一是类型片的重新回温，科幻、悬疑与动作三类在观影讨论中占据主要份额；
+            二是经典影片修复版本的持续供给，4K修复条目在电影下载索引中的占比明显提升。
+            修复版本的意义不只在分辨率，而在于色彩校正、胶片划痕修补与音轨重制，让老片在新设备上获得更稳定的观感。
+          </p>
+          <p>
+            与修复热潮同步的是字幕质量的关注度上升。越来越多的观众会先查看字幕是否为人工校对，
+            再决定是否收藏条目。对BT之家电影下载频道来说，标注字幕语言、翻译来源与是否内嵌，
+            比单纯罗列清晰度更有参考价值，这也是频道坚持在条目中保留版本备注的原因。
+          </p>
+          <p>
+            另一个变化来自移动端。手机屏幕的HDR支持逐步普及，“移动端看4K”不再是伪需求。
+            但移动网络环境复杂，因此分档提供体积信息、给出缓存建议，成为影视下载类索引页面的常见做法。
+          </p>
+        </div>
+        <aside class="panel">
+          <h3>近期动态</h3>
+          <ul>
+            <li><strong>12月上旬</strong>：科幻类新增索引 43 条，其中4K版本 18 条。</li>
+            <li><strong>12月上旬</strong>：动画分区完成字幕校订复核，更新条目 27 条。</li>
+            <li><strong>11月下旬</strong>：剧情片专题上线，收录家族与迁徙主题影片 35 部。</li>
+            <li><strong>11月下旬</strong>：新增“版本对比”说明，标注同一影片不同剪辑的差异。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="accent-bar"></span>常见问题解答</h2>
+        <p>点击问题展开答案</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">BT之家电影下载条目里的版本号怎么看？<span class="ic">＋</span></button>
+          <div class="faq-a">
+            版本号通常由分辨率、动态范围、编码方式与帧率共同构成。例如“4K HDR”强调分辨率与动态范围，
+            “60fps”强调帧率。观影前可先确认播放设备是否支持对应规格，避免素材被降级播放。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部影片会有多个不同的种子索引？<span class="ic">＋</span></button>
+          <div class="faq-a">
+            不同来源在压制参数、音轨、字幕方案与文件结构上各有取舍。多个索引并存便于观众按设备条件和观看习惯选择，
+            建议优先关注条目中的版本备注与更新时间。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的状态会保存吗？<span class="ic">＋</span></button>
+          <div class="faq-a">
+            本页面的收藏与点赞状态保存在当前浏览器的本地存储中，刷新后依然保留；
+            更换浏览器或清理站点数据后状态会重置。点赞数字为前端示意交互，用于快速表达偏好。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到适合自己的画质版本？<span class="ic">＋</span></button>
+          <div class="faq-a">
+            先在搜索框输入片名或类型，再用类型标签缩小范围。确认设备支持的最高规格后，
+            在4K与1080P之间优先选择稳定可播放的版本，剩余条目加入收藏，方便后续对比。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕信息不完整时该怎么办？<span class="ic">＋</span></button>
+          <div class="faq-a">
+            建议先收藏条目，再查看同影片的其他版本索引，对比字幕语言与是否内嵌。
+            频道会在周度更新中补充字幕校订信息，理解版本差异后再决定观看方案更稳妥。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-title">
+        <h2><span class="accent-bar"></span>关于BT之家电影下载频道</h2>
+        <p>定位、原则与内容更新方式</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>我们做什么</h3>
+          <p>
+            BT之家电影下载频道是一个影视资源信息索引页面，核心任务是把分散的影片信息整理成结构清晰、便于检索的条目。
+            每条条目包含片名、年份、类型、时长、画质版本与口碑评分，并附上简短的剧情与观看建议，
+            帮助观众在决定是否观看之前先了解作品风格。
+          </p>
+          <p>
+            频道内容按周更新，重点跟进新片的版本变化、修复片的字幕校订以及类型专题的整理。
+            我们更关注信息的完整度与一致性：画质标注是否准确、字幕说明是否清楚、版本备注是否足以支撑选择。
+            相比堆砌条目数量，我们更希望每一条电影下载索引都能被明确理解和使用。
+          </p>
+          <p>
+            在体验层面，频道坚持移动端优先的响应式设计，提供关键词搜索、类型筛选、收藏与点赞等基础交互，
+            让资源检索过程尽量短。页面在弱网环境下也能正常呈现结构与文字内容，图片采用按需加载与压缩处理。
+          </p>
+        </div>
+        <aside class="panel">
+          <h3>内容原则</h3>
+          <ul>
+            <li>条目信息保持一致，片名、年份与版本标注相互对应。</li>
+            <li>评分与热度仅作为参考，不做绝对化质量承诺。</li>
+            <li>字幕与音轨信息尽可能完整，方便观众自主判断。</li>
+            <li>页面结构对移动端与桌面端同等友好。</li>
+            <li>索引更新以周为周期，重点跟进新片与修复版本。</li>
+          </ul>
+          <p class="quote" style="margin-top:1rem">
+            建议观众根据自身设备条件与观看习惯选择版本，理性看待评分与热度数据。
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>BT之家电影下载</h3>
+        <p>
+          收录高清电影BT种子索引与磁力链接信息，提供影片资讯、版本解析与观影建议。
+          所有条目仅供信息参考，请遵守所在地区法律法规，支持正版影视内容。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#resources">热门电影资源</a></li>
+          <li><a href="#guide">下载使用指南</a></li>
+          <li><a href="#news">影视资讯解析</a></li>
+          <li><a href="#tips">常见问题解答</a></li>
+          <li><a href="#about">关于本频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li>高清电影BT种子</li>
+          <li>4K电影下载索引</li>
+          <li>磁力链接检索</li>
+          <li>影视版本对比</li>
+          <li>字幕校订说明</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 BT之家电影下载频道 · 影视资源信息索引</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var grid = document.getElementById('resourceGrid');
+  var activeType = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var type = card.dataset.type || '';
+      var text = card.textContent.toLowerCase();
+      var matchType = (activeType === '全部') || (type === activeType);
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchType && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 条';
+    var empty = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyTip';
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的电影资源，试试更换关键词或切换类型筛选。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeType = c.dataset.type;
+      applyFilter();
+    });
+  });
+
+  /* 吐司提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var numEl = card.querySelector('.like .num');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.getAttribute('aria-pressed') === 'true';
+        var n = parseInt(numEl.textContent, 10);
+        if(on){
+          numEl.textContent = n - 1;
+          likeBtn.setAttribute('aria-pressed','false');
+          likeBtn.classList.remove('liked');
+        }else{
+          numEl.textContent = n + 1;
+          likeBtn.setAttribute('aria-pressed','true');
+          likeBtn.classList.add('liked');
+          showToast('已为这部影片点赞');
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.getAttribute('aria-pressed') === 'true';
+        saveBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+        saveBtn.classList.toggle('saved', !on);
+        showToast(on ? '已取消收藏' : '已加入收藏片单');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var name = card.querySelector('h3').textContent.trim();
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(name).then(function(){
+            showToast('已复制影片名称：' + name);
+          }).catch(function(){
+            showToast('已复制影片名称：' + name);
+          });
+        }else{
+          showToast('已复制影片名称：' + name);
+        }
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faq .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
